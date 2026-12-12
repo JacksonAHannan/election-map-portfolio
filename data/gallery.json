@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-12-11",
   "scope": "Unique generated raster renders from publication output collections and studio exports. Includes maps, design variants and companion charts. Duplicate bytes and SVG alternatives are collapsed; raw scans, vendor assets and browser captures are excluded. Web images are resized derivatives; original source fingerprints are retained.",
   "collections": [
     {
@@ -541,6 +541,33 @@
       "notes": "",
       "credit": "",
       "claim": "Illustrative studio design example; not verified election results."
+    },
+    {
+      "id": "alabama-2017-nick-saban-write-ins",
+      "claim": "",
+      "credit": "This map was created using data from the Redistricting Data Hub.",
+      "title": "Nick Saban write-ins in Alabama’s 2017 Senate election",
+      "notes": "The county appendix to the Alabama State Canvassing Board’s December 28, 2017 canvass identifies 422 write-ins for Nick Saban across 47 counties. Some ballots omit names or are difficult to read. The transcription includes likely spelling variants. The county map uses Redistricting Data Hub boundaries. The precinct detail uses 2017 VEST geography and Morgan County’s original returns.",
+      "source_url": "https://www.sos.alabama.gov/alabama-votes/voter/election-information/2017",
+      "source_label": "Alabama Secretary of State · 2017 election returns"
+    },
+    {
+      "id": "alabama-2017-senate-to-2026-governor-swing",
+      "claim": "",
+      "credit": "This map was created using data from the Redistricting Data Hub.",
+      "title": "Doug Jones in Alabama’s 2017 Senate and 2026 governor races",
+      "notes": "The map compares Jones’s two-party margin against Roy Moore in 2017 and Tommy Tuberville in 2026. The 2017 VEST precinct returns differ slightly from the certified canvass. The 2026 returns come from the archived Alabama county precinct files. The map uses Census voting-age population to reconcile boundary changes and estimates where to place separately reported 2026 votes within each county. Both years use the same 1,937 reporting areas.",
+      "source_url": "https://doi.org/10.7910/DVN/VNJAB1",
+      "source_label": "VEST · 2017 election returns and precinct boundaries"
+    },
+    {
+      "id": "alabama-2026-state-board-of-education",
+      "claim": "",
+      "credit": "This map was created using data from the Redistricting Data Hub.",
+      "title": "Alabama State Board of Education elections, 2026",
+      "notes": "The archived Alabama Secretary of State county precinct returns cover Districts 2, 4, 6 and 8. District 4 had one named candidate. The map uses the 2021 State Board district plan and reporting areas derived from Redistricting Data Hub precinct boundaries. Some geographic assignments are estimated. The district totals include separately reported absentee and provisional votes. Those ballots have no precinct location on the map.",
+      "source_url": "https://services7.arcgis.com/jF2q3LPxL7PETdYk/ArcGIS/rest/services/_2021_Alabama_State_Bd_of_Education/FeatureServer/0",
+      "source_label": "Alabama GeoHub · State Board of Education district plan"
     }
   ],
   "images": [
@@ -2317,6 +2344,50 @@
       "height": 2730
     },
     {
+      "id": "8d82fb74a98db6e6",
+      "title": "Nick Saban’s Alabama Senate write-ins by county, 2017",
+      "collection": "alabama-2017-nick-saban-write-ins",
+      "state": "Alabama",
+      "years": [
+        "2017"
+      ],
+      "category": "Election results",
+      "source_path": "outputs/alabama-2017-nick-saban-write-ins/alabama-2017-nick-saban-write-ins.png",
+      "source_sha256": "8d82fb74a98db6e6b1deccc04e1ee5a35b77eedd61ab479e9eadc2021b67f4cc",
+      "source_bytes": 1222486,
+      "variant": "",
+      "image": "assets/maps/8d82fb74a98db6e6.webp",
+      "thumbnail": "assets/thumbs/8d82fb74a98db6e6.webp",
+      "caveat": "The county returns identify at least 422 write-in votes across 47 counties.",
+      "companion_id": "f3f838a1ecb4bbfd",
+      "original_width": 3360,
+      "original_height": 3360,
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": "f3f838a1ecb4bbfd",
+      "title": "Nick Saban’s Alabama Senate write-ins by precinct, 2017",
+      "collection": "alabama-2017-nick-saban-write-ins",
+      "state": "Alabama",
+      "years": [
+        "2017"
+      ],
+      "category": "Election results",
+      "source_path": "outputs/alabama-2017-nick-saban-write-ins/alabama-2017-saban-precinct-detail.png",
+      "source_sha256": "f3f838a1ecb4bbfd3b025fe854f6024e55e0f53da92a902e4e5fdbf55ce54ce1",
+      "source_bytes": 1048360,
+      "variant": "",
+      "image": "assets/maps/f3f838a1ecb4bbfd.webp",
+      "thumbnail": "assets/thumbs/f3f838a1ecb4bbfd.webp",
+      "caveat": "Eight counties reported enough detail to locate 95 of the 422 identified votes in 67 reporting areas.",
+      "companion_id": "8d82fb74a98db6e6",
+      "original_width": 3360,
+      "original_height": 3072,
+      "width": 3000,
+      "height": 2743
+    },
+    {
       "id": "38e0b02618e449e3",
       "title": "Alabama 2017 senate current cd 01",
       "collection": "alabama-2017-senate-current-congressional-districts",
@@ -2475,6 +2546,28 @@
       "original_height": 1350,
       "width": 2160,
       "height": 1350
+    },
+    {
+      "id": "ab85739bca75c84c",
+      "title": "Doug Jones’s change in margin, 2017 Senate to 2026 governor",
+      "collection": "alabama-2017-senate-to-2026-governor-swing",
+      "state": "Alabama",
+      "years": [
+        "2017",
+        "2026"
+      ],
+      "category": "Electoral change",
+      "source_path": "outputs/alabama-2017-senate-to-2026-governor-swing/alabama-2017-senate-to-2026-governor-swing.png",
+      "source_sha256": "ab85739bca75c84c49289dacd3d46a2ece73096c4a89bf2ed6818dd36296809f",
+      "source_bytes": 2234825,
+      "variant": "",
+      "image": "assets/maps/ab85739bca75c84c.webp",
+      "thumbnail": "assets/thumbs/ab85739bca75c84c.webp",
+      "caveat": "Precinct changes use estimated allocations to compare the two elections on common boundaries.",
+      "original_width": 3360,
+      "original_height": 3600,
+      "width": 2800,
+      "height": 3000
     },
     {
       "id": "67184ce7efef7258",
@@ -18295,6 +18388,27 @@
       "original_width": 3300,
       "original_height": 4200,
       "width": 2357,
+      "height": 3000
+    },
+    {
+      "id": "63462719c1ea2683",
+      "title": "Alabama State Board of Education elections, 2026",
+      "collection": "alabama-2026-state-board-of-education",
+      "state": "Alabama",
+      "years": [
+        "2026"
+      ],
+      "category": "Election results",
+      "source_path": "outputs/alabama-2026-state-board-of-education/alabama-2026-state-board-of-education.png",
+      "source_sha256": "63462719c1ea268376b29e90f0defa193b9d946080bf8197f50fdcba8e16b5ca",
+      "source_bytes": 1770659,
+      "variant": "",
+      "image": "assets/maps/63462719c1ea2683.webp",
+      "thumbnail": "assets/thumbs/63462719c1ea2683.webp",
+      "caveat": "Four districts held elections. District 4 was unopposed. Separately reported ballots count toward district totals.",
+      "original_width": 4320,
+      "original_height": 4320,
+      "width": 3000,
       "height": 3000
     },
     {

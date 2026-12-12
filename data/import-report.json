@@ -1,7 +1,7 @@
 {
-  "eligible_rasters": 1121,
-  "unique_images": 1114,
-  "collections": 77,
+  "eligible_rasters": 1125,
+  "unique_images": 1118,
+  "collections": 80,
   "excluded": [
     {
       "path": "outputs/alabama-2026-jackson-meeting/qa/lo-render/slide-16.png",
@@ -935,5 +935,5 @@
     }
   ],
   "duplicate_count": 7,
-  "svg_alternates_not_copied": 699
+  "svg_alternates_not_copied": 703
 }

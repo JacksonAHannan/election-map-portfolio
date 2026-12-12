@@ -9,6 +9,10 @@
 
   // A small editorial selection; the complete catalog remains in All maps.
   const selection = [
+    '8d82fb74a98db6e6', 'ab85739bca75c84c', '63462719c1ea2683', '788f48d5539d90a5',
+    '10a0813ae31009b7', 'b89efb9d39d46625', 'a2f5aea4dc0a0a87', 'b2b44ccef3ad3f21',
+  ];
+  const captions = new Map([
     ['f7962bde494e35ce', 'Alabama Senate special election, 2017'],
     ['788f48d5539d90a5', 'Tennessee presidential shift, 2016–2024'],
     ['10a0813ae31009b7', 'Kansas swing relative to the nation, 2016–2024'],
@@ -17,10 +21,9 @@
     ['a2f5aea4dc0a0a87', 'Huntsville City Council District 2, 2026'],
     ['b2b44ccef3ad3f21', 'Florida special elections, 2026'],
     ['209dddc318b9935a', 'Southern midterm scenario, 2026'],
-  ];
-  const captions = new Map(selection);
+  ]);
   const byId = new Map(data.images.map(m => [m.id, m]));
-  const selected = selection.map(([id]) => byId.get(id)).filter(Boolean);
+  const selected = selection.map(id => byId.get(id)).filter(Boolean);
   const collections = new Map(data.collections.map(c => [c.id, c]));
   const imageURL = (m, key = 'image') => `${m[key]}?v=${m.source_sha256.slice(0, 12)}`;
   const filterIds = ['search', 'state', 'series', 'year', 'category'];
@@ -152,8 +155,8 @@
       if ($('sort').value === 'newest') filtered.sort((a, b) => Math.max(0, ...b.years.map(Number)) - Math.max(0, ...a.years.map(Number)) || mapTitle(a).localeCompare(mapTitle(b)));
       else if ($('sort').value === 'title') filtered.sort((a, b) => mapTitle(a).localeCompare(mapTitle(b)));
       else filtered.sort((a, b) => {
-        const ai = selection.findIndex(([id]) => id === a.id);
-        const bi = selection.findIndex(([id]) => id === b.id);
+        const ai = selection.indexOf(a.id);
+        const bi = selection.indexOf(b.id);
         return (ai < 0 ? selection.length : ai) - (bi < 0 ? selection.length : bi);
       });
     } else filtered = selected;
@@ -203,8 +206,19 @@
     $('viewer-claim').textContent = col.claim;
     $('viewer-claim').hidden = !col.claim;
     $('viewer-caveat').textContent = m.category === 'Scenarios' ? 'Hypothetical scenario.'
-      : isEstimated(m) ? 'Split precincts use estimated 2024 whole-precinct benchmarks.' : '';
+      : isEstimated(m) ? 'Split precincts use estimated 2024 whole-precinct benchmarks.' : m.caveat || '';
     $('viewer-caveat').hidden = !$('viewer-caveat').textContent;
+    const companion = byId.get(m.companion_id);
+    $('viewer-companion').hidden = !companion;
+    if (companion) {
+      $('companion-link').textContent = companion.title;
+      $('companion-link').href = '?series=' + encodeURIComponent(companion.collection) + '#map=' + companion.id;
+    }
+    $('viewer-reference').hidden = !col.source_url;
+    if (col.source_url) {
+      $('reference-link').textContent = col.source_label;
+      $('reference-link').href = col.source_url;
+    }
     $('viewer-credit').replaceChildren();
     $('viewer-credit').hidden = !col.credit;
     if (col.credit) {
@@ -248,7 +262,7 @@
   });
 
   const initialMap = location.hash.startsWith('#map=') ? byId.get(location.hash.slice(5)) : null;
-  if (initialMap && !captions.has(initialMap.id)) view = 'all';
+  if (initialMap && !selection.includes(initialMap.id)) view = 'all';
   render();
   if (initialMap) openMap(initialMap);
 })();

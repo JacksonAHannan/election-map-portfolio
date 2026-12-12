@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-21",
+  "snapshot_date": "2026-12-11",
   "hash_algorithm": "sha256",
   "scope": "Complete public portfolio and web gallery; excludes environments, caches and this manifest itself. Original six-map snapshot is preserved in outputs and sources/snapshot-provenance.json.",
   "files": [
@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8707,
-      "sha256": "aade89b904db05c98c2057a87ff27dc606c9f788c261174bb38e5a65765d587a"
+      "bytes": 9374,
+      "sha256": "edec8e20b099f18c425a5b4fb08bf2ad86d7a81fd73d07b1014022c7b536b1cd"
     },
     {
       "path": "assets/favicon.svg",
@@ -2260,6 +2260,11 @@
       "sha256": "2738f75a59c0d0b7801ffc08604b20536a6d598c75ad08c87796aeb5b120c245"
     },
     {
+      "path": "assets/maps/63462719c1ea2683.webp",
+      "bytes": 407882,
+      "sha256": "8f604f0bd630aabaf4555b7c3d876bb31641848f97f4dbcaf3ed25c02705fda5"
+    },
+    {
       "path": "assets/maps/635d14a6073704af.webp",
       "bytes": 103628,
       "sha256": "cb2c953cb7f3487812a5fbe2d31b1f967b82418a9a556cea5f829ba246a16439"
@@ -3165,6 +3170,11 @@
       "sha256": "29e0313cbd2fc4888c6f6ee8539f52ce49e0c14e6523f15c6a823306867d6f15"
     },
     {
+      "path": "assets/maps/8d82fb74a98db6e6.webp",
+      "bytes": 375152,
+      "sha256": "9edd438d8498d43ee6d476454863192f1ea5a34fb200b586675eb34761d44932"
+    },
+    {
       "path": "assets/maps/8d9fd9c2cb15e394.webp",
       "bytes": 95914,
       "sha256": "53022741e0215696cbcf4d5b5e9aceddb4e1c1b60a890c4d1d49c1cce48be138"
@@ -3833,6 +3843,11 @@
       "path": "assets/maps/ab852bb5164cc422.webp",
       "bytes": 156092,
       "sha256": "23ea51208771d7a4b3541969fcfbe34af3b82d0cb13994696f9b48d035958319"
+    },
+    {
+      "path": "assets/maps/ab85739bca75c84c.webp",
+      "bytes": 569124,
+      "sha256": "ed35f5fe5a534ca053091bd2c803b8253664475f7c1c06aaaa201c58bfb0c891"
     },
     {
       "path": "assets/maps/ac403eccfa8cb87b.webp",
@@ -5363,6 +5378,11 @@
       "path": "assets/maps/f3cdcb4a2223e47b.webp",
       "bytes": 203228,
       "sha256": "f7ba5bddb112f07a2badcaf8a27cef00dc3609731686243039d0c5cabf937e5e"
+    },
+    {
+      "path": "assets/maps/f3f838a1ecb4bbfd.webp",
+      "bytes": 296210,
+      "sha256": "ac03de988cddf5a42521596af5b5cca04a27b74c37392a2aa07afe985ca8a19a"
     },
     {
       "path": "assets/maps/f46f9361d44629c6.webp",
@@ -7830,6 +7850,11 @@
       "sha256": "0321b4ef83fa5cc33ce5a8866f1af4001677018bdda5a30c664a6993a3b64eaf"
     },
     {
+      "path": "assets/thumbs/63462719c1ea2683.webp",
+      "bytes": 46112,
+      "sha256": "863077f3b6d899ac7fb055c52f797ccff9836fbf1741525b5993b4ca49e3b364"
+    },
+    {
       "path": "assets/thumbs/635d14a6073704af.webp",
       "bytes": 18882,
       "sha256": "dad9ed16f5fd5a48fbb7ce2014cfbbd8598c5a4fe12425fa3ae9f4ae88c4ed89"
@@ -8735,6 +8760,11 @@
       "sha256": "63371f98128b52b296fe8d794fd64871d5c99b7ca8a8e9a86a09e73218546be4"
     },
     {
+      "path": "assets/thumbs/8d82fb74a98db6e6.webp",
+      "bytes": 49146,
+      "sha256": "435f2644aa44643d2d3599a5897368902e0c2d3d41e2d36cd48e3190ffa905f1"
+    },
+    {
       "path": "assets/thumbs/8d9fd9c2cb15e394.webp",
       "bytes": 16056,
       "sha256": "b03d3c1e42b57547169cea6db7dd635a72fb871206e90846bf171bbfbcaa03cc"
@@ -9403,6 +9433,11 @@
       "path": "assets/thumbs/ab852bb5164cc422.webp",
       "bytes": 36644,
       "sha256": "161340e30a52968b1bc2f2310f748db3e7f465439064617128425a91da9155fe"
+    },
+    {
+      "path": "assets/thumbs/ab85739bca75c84c.webp",
+      "bytes": 53412,
+      "sha256": "4ed19e51f2666446e6919a3981f6af54098ed7ece280671e112ea11816058461"
     },
     {
       "path": "assets/thumbs/ac403eccfa8cb87b.webp",
@@ -10935,6 +10970,11 @@
       "sha256": "781b571597016fc9a177837170afdf63e30c06fedd589700a3f08937d39cb575"
     },
     {
+      "path": "assets/thumbs/f3f838a1ecb4bbfd.webp",
+      "bytes": 35534,
+      "sha256": "2b68a7f381473ca6dadd844d15b43abfcea10f016c744121ea2d7d22e5f0878e"
+    },
+    {
       "path": "assets/thumbs/f46f9361d44629c6.webp",
       "bytes": 21418,
       "sha256": "f9e1cbb8a2641006f1038f612e4d2fcc391458a77a4b7e95cd6a8819da8d13ee"
@@ -11171,18 +11211,18 @@
     },
     {
       "path": "data/gallery.js",
-      "bytes": 991498,
-      "sha256": "c3c7c6c1a69e9f6079188eeea4b6ba891f09785bea8f1c6e88d6d1808da4f0dd"
+      "bytes": 996778,
+      "sha256": "9f33e8e03439b0ce1eb178dbaa9f37b0639aa7124b55362aac7f6de23cbbd67d"
     },
     {
       "path": "data/gallery.json",
-      "bytes": 1168152,
-      "sha256": "b98dede05c25477904d1eca2705cb0452bd05be4c9bccf1967e64383c46fa194"
+      "bytes": 1174303,
+      "sha256": "0bc3318fd6ad402b8c195b720383611a887bdb5fcc16bf44bf0779b94173e58e"
     },
     {
       "path": "data/import-report.json",
       "bytes": 38650,
-      "sha256": "5928fc73f74b1956d3a092cb3d237565a78a9334c7f135624edaef452e39abc8"
+      "sha256": "d3ae9b9bd02f996e3de96e4521d8b72d7fa49f28b09f25051c45d775518009bd"
     },
     {
       "path": "docs/DATA_SOURCES.md",
@@ -11211,8 +11251,8 @@
     },
     {
       "path": "docs/WEBSITE_TASK.md",
-      "bytes": 13234,
-      "sha256": "69e75a63bc41b7a98026947e3ff23cbc7ac1f3aed686ff0a85c59bbcbc764977"
+      "bytes": 14641,
+      "sha256": "ed906189af90c9968f72963e0c410f75215665d4524cfa3966d79002f76309fc"
     },
     {
       "path": "election_maps/__init__.py",
@@ -11236,13 +11276,13 @@
     },
     {
       "path": "gallery.js",
-      "bytes": 12230,
-      "sha256": "9aeb41b24d61275e1765b93eea996d0f62ece4b2577447d9002e8dea24a974e4"
+      "bytes": 12853,
+      "sha256": "f337cdea7cb2a2533f29521b5a5fd3258ae9f36b95632048843aa533bb8571d0"
     },
     {
       "path": "index.html",
-      "bytes": 5235,
-      "sha256": "944acde5b4c9763e88de3fcf626630b12520ce26c5af0416bd9ef4b2de85e2ca"
+      "bytes": 5394,
+      "sha256": "4be5b45949d98bb42fb99d03e5b1580a4acd825adade7ba4526f17c418b46ec0"
     },
     {
       "path": "outputs/alabama-1992-2024-presidential-realignment/README.md",
@@ -11421,18 +11461,23 @@
     },
     {
       "path": "scripts/import-gallery.py",
-      "bytes": 8992,
-      "sha256": "0bf7fd925c5f29c6b75eb50f7e7689a8c2bcd262fb60a1e7dc3c471904bab597"
+      "bytes": 11349,
+      "sha256": "a223424269462335e0edc877909d73690bd733125e0ec9010389da447336ffbe"
     },
     {
       "path": "scripts/refresh-manifest.py",
-      "bytes": 1135,
-      "sha256": "0d53856d2aefe121cfd7476da8828d7784ccdf253c1a300f1b1b0ef2c14e5371"
+      "bytes": 1184,
+      "sha256": "c2a548a4e2053da8f70c1304883fc3ed95a0455971cf8a97722a33f21101f7ad"
     },
     {
       "path": "scripts/verify-portfolio.py",
       "bytes": 4724,
       "sha256": "1c4fac5f39a6bfcdfb13364f34ca6aa57363c4542b501bca209c5bf4bfbae899"
+    },
+    {
+      "path": "sources/gallery-selection.json",
+      "bytes": 3810,
+      "sha256": "66b35c9bf9f718b918efb0cf822fd89e9de06f78d8011832635af202ce98c3b9"
     },
     {
       "path": "sources/snapshot-provenance.json",
@@ -11446,8 +11491,8 @@
     },
     {
       "path": "tests/browser_gallery.py",
-      "bytes": 6869,
-      "sha256": "e819f0b4b2d78c66a254f8356a3c5b00dbaa8bbe9badf97c59a00297bb56d3fc"
+      "bytes": 7970,
+      "sha256": "b78feeb5ed169e26f389a4e04e67551b3c002ccb08de10c43e54d6c087af43bf"
     },
     {
       "path": "tests/test_cartography.py",
@@ -11456,8 +11501,8 @@
     },
     {
       "path": "tests/test_gallery_import.py",
-      "bytes": 2519,
-      "sha256": "d89bb482cabb45ef54f804c26f6a67cd23a3843cccea29ba95b62ff19488692e"
+      "bytes": 4343,
+      "sha256": "e10dc3457709a52728a162899fc8b6129d119eba00de424e4c830751f6465254"
     },
     {
       "path": "tests/test_invariants.py",

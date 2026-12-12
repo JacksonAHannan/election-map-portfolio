@@ -54,3 +54,41 @@ def test_known_broken_studio_intermediate_is_accounted_for_and_completed_example
     report=json.loads((site/'data/import-report.json').read_text())
     assert len(report['excluded'])==1
     assert 'empty inset' in report['excluded'][0]['reason']
+
+
+def test_selected_import_keeps_published_works_and_skips_unselected_files(tmp_path, monkeypatch):
+    archive = tmp_path / 'archive'
+    bundle = archive / 'outputs/alabama-2026-test'
+    bundle.mkdir(parents=True)
+    site = tmp_path / 'site'
+    site.mkdir()
+    module = importer()
+    monkeypatch.setattr(module, 'ROOT', site)
+    args = ['import-gallery.py', '--archive', str(archive)]
+    monkeypatch.setattr('sys.argv', args)
+    Image.new('RGB', (20, 20), 'red').save(bundle / 'original.png')
+    module.main()
+    catalog = site / 'data/gallery.json'
+    original = json.loads(catalog.read_text())['images'][0]
+    (bundle / 'original.png').unlink()
+    Image.new('RGB', (20, 20), 'blue').save(bundle / 'selected.png')
+    Image.new('RGB', (20, 20), 'yellow').save(bundle / 'other.png')
+    (bundle / 'selected.svg').touch()
+    name = 'outputs/alabama-2026-test/selected.png'
+    (site / 'sources').mkdir()
+    (site / 'sources/gallery-selection.json').write_text(json.dumps({
+        'updated': '2026-12-11', 'maps': {name: {'title': 'Selected map'}}
+    }))
+    monkeypatch.setattr('sys.argv', [*args, '--add-selected'])
+    module.main()
+    records = json.loads(catalog.read_text())['images']
+    assert original in records and len(records) == 2
+    assert {m['title'] for m in records} == {original['title'], 'Selected map'}
+    report = site / 'data/import-report.json'
+    assert json.loads(report.read_text())['svg_alternates_not_copied'] == 1
+    files = {p: p.read_bytes() for p in (site / 'assets').rglob('*.webp')}
+    assert len(files) == 4
+    first_catalog, first_report = catalog.read_bytes(), report.read_bytes()
+    module.main()
+    assert (catalog.read_bytes(), report.read_bytes()) == (first_catalog, first_report)
+    assert all(p.read_bytes() == contents for p, contents in files.items())

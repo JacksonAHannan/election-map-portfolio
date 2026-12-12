@@ -76,3 +76,16 @@ Implementation evidence: selected-work page now opens directly on eight uncroppe
 The updated browser suite passed against the local site, verifying eight distinct highlights, maps within 200px of the top, all archive browsing/filter/pagination behavior, scenario and estimate caveats, keyboard use, legacy URLs, source disclosure, and 320/390/768/1440px layouts. Screenshots inspected at desktop and mobile sizes. Existing browser assertions were updated where the intentionally changed UI replaces pills with a category select and moves advanced controls into disclosure; their behavior coverage was retained and expanded. Next: final integrity checks and publication.
 
 UI update complete: d28ced8de10bf1df2151e750421d59f0f48dafc7 deployed successfully in GitHub Pages run 44951991002. Live HTML, JavaScript and CSS returned HTTP 200 and matched local committed SHA-256 hashes. The updated complete browser suite passed again against the public site at desktop, tablet and mobile widths, with no JavaScript or HTTP failures. All 16 website tests and the 2,294-file inventory check passed. No map or catalog records were changed. No blocker remains.
+
+## December 2026 map additions
+
+Goal: add recent finished maps to the live portfolio. Keep the eight-map homepage and existing share links. Publish web derivatives and reviewed source notes only.
+
+- [x] Compare recent work against the November 21 catalog. Select the two Nick Saban write-in maps, Doug Jones’s 2017–2026 margin change and the State Board of Education overview. Each matches its source bundle manifest.
+- [x] Add the four maps, surface three on the homepage and make the precinct companion easy to find. Retain source fingerprints and geographic coverage notes.
+- [x] Check the original catalog against the refreshed site, exercise desktop and mobile browsing, and verify the public file inventory.
+- [ ] Publish the update to the existing Pages site and verify the live map links and derivatives.
+
+The first browser run opened the linked two-map Saban collection successfully. The archive pagination check then inherited that filter. The test now checks both members and clears the collection before exercising the full archive.
+
+Local verification passed for all 17 tests and 2,303 publication files. All 1,114 previous records, their 77 collections and the tracked image files matched the November release. Four original fingerprints matched the source manifests. Browser checks passed at 320, 390, 768 and 1440 pixels, including forward and return navigation between the Saban maps.

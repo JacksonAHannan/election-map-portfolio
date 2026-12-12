@@ -2,24 +2,28 @@
 
 Election cartography by Jackson A. Hannan. [Visit the portfolio website](https://jacksonahannan.github.io/election-map-portfolio/) for selected election maps and the complete archive.
 
-The searchable website now contains 1,114 unique works across 77 collections. It preserves the original six-map portfolio below, including the original PNGs, source attribution, saved audits and Python reproduction workflows. The additional collection is published as web-sized derivatives, with original paths and SHA-256 fingerprints retained. No raw election tables, source scans, or voter files are included.
+The searchable website now contains 1,118 unique works across 80 collections. It preserves the original six-map portfolio below, including the original PNGs, source attribution, saved audits and Python reproduction workflows. The additional collection is published as web-sized derivatives, with original paths and SHA-256 fingerprints retained. No raw election tables, source scans, or voter files are included.
 
 ## Website
 
 [Map corrections and visual review](docs/MAP_REVIEW.md) documents the split-precinct benchmark correction and full-collection visual inspection.
 
+The December selection adds [Nick Saban’s 2017 Alabama write-ins by county](https://jacksonahannan.github.io/election-map-portfolio/#map=8d82fb74a98db6e6) and [by precinct](https://jacksonahannan.github.io/election-map-portfolio/#map=f3f838a1ecb4bbfd), [Doug Jones’s 2017–2026 margin change](https://jacksonahannan.github.io/election-map-portfolio/#map=ab85739bca75c84c), and [the 2026 State Board of Education elections](https://jacksonahannan.github.io/election-map-portfolio/#map=63462719c1ea2683).
+
 The buildless site runs on GitHub Pages from `main` at the repository root. It opens with eight selected maps. **All maps** contains every catalog work, with search and geography controls; collection, year, subject and sorting are under **More filters**. Open a map for the large image and expandable sources/details. Filtered views and map links remain shareable, including links from the previous layout. Scenarios and estimated split-precinct comparisons are labeled.
 
 [UI research and selection rationale](docs/UI_RESEARCH.md) records the primary guidance and portfolio examples used for the simpler layout.
 
-For local preview, run `python -m http.server 8000` from this directory. To refresh from a local Election-Maps archive:
+For local preview, run `python -m http.server 8000` from this directory. To add or refresh the four maps listed in `sources/gallery-selection.json` from a local Election-Maps archive:
 
 ```bash
-uv run python scripts/import-gallery.py --archive /path/to/Election-Maps
+uv run python scripts/import-gallery.py --archive /path/to/Election-Maps --add-selected
 uv run python scripts/refresh-manifest.py
 uv run python scripts/verify-portfolio.py
 uv run pytest -q
 ```
+
+Omit `--add-selected` to rebuild the full archive from every eligible render.
 
 `data/import-report.json` accounts for eligible renders, identical duplicates, excluded source/support images, and SVG alternatives. `data/gallery.json` retains source identity and collection notes; `data/gallery.js` is the same data for the browser. Web derivatives use a maximum 3,000-pixel edge plus 760-pixel thumbnails. The importer leaves the source archive unchanged. Regenerate rather than hand-edit these files. Python workflows use GeoPandas, pandas, NumPy and Matplotlib.
 
