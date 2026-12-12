@@ -84,8 +84,10 @@ Goal: add recent finished maps to the live portfolio. Keep the eight-map homepag
 - [x] Compare recent work against the November 21 catalog. Select the two Nick Saban write-in maps, Doug Jones’s 2017–2026 margin change and the State Board of Education overview. Each matches its source bundle manifest.
 - [x] Add the four maps, surface three on the homepage and make the precinct companion easy to find. Retain source fingerprints and geographic coverage notes.
 - [x] Check the original catalog against the refreshed site, exercise desktop and mobile browsing, and verify the public file inventory.
-- [ ] Publish the update to the existing Pages site and verify the live map links and derivatives.
+- [x] Publish the update to the existing Pages site and verify the live map links and derivatives.
 
 The first browser run opened the linked two-map Saban collection successfully. The archive pagination check then inherited that filter. The test now checks both members and clears the collection before exercising the full archive.
 
 Local verification passed for all 17 tests and 2,303 publication files. All 1,114 previous records, their 77 collections and the tracked image files matched the November release. Four original fingerprints matched the source manifests. Browser checks passed at 320, 390, 768 and 1440 pixels, including forward and return navigation between the Saban maps.
+
+Release ede769d deployed successfully in [GitHub Pages run 48906603480](https://github.com/JacksonAHannan/election-map-portfolio/actions/runs/48906603480). All four public deep links opened the intended image and coverage note. The eight new WebPs, both catalogs, HTML, JavaScript and inventory matched their local SHA-256 values. The full browser suite also passed against the public site.

@@ -11251,8 +11251,8 @@
     },
     {
       "path": "docs/WEBSITE_TASK.md",
-      "bytes": 14641,
-      "sha256": "ed906189af90c9968f72963e0c410f75215665d4524cfa3966d79002f76309fc"
+      "bytes": 15033,
+      "sha256": "460e3376af7b61b59971cbb86509a0c252950846eccc2548733ede12927667c7"
     },
     {
       "path": "election_maps/__init__.py",
